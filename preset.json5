@@ -76,6 +76,12 @@
       matchUpdateTypes: ['minor', 'patch'],
       groupName: 'dev dependencies',
     },
+    {
+      description: 'Group pre-commit hook updates separately',
+      matchManagers: ['pre-commit'],
+      matchUpdateTypes: ['minor', 'patch', 'digest', 'pin', 'pinDigest'],
+      groupName: 'pre-commit hooks',
+    },
   ],
 
   vulnerabilityAlerts: {
