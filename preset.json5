@@ -24,7 +24,6 @@
     // Groups
     'group:allNonMajor',
     'group:allDigest',
-    'group:githubArtifactActions',
   ],
 
   // Default range strategy for dependencies.
