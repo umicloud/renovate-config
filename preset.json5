@@ -64,6 +64,18 @@
       matchUpdateTypes: ['pinDigest'],
       minimumReleaseAge: null,
     },
+    {
+      description: 'Group GitHub Actions separately',
+      matchManagers: ['github-actions'],
+      matchUpdateTypes: ['minor', 'patch', 'digest', 'pin', 'pinDigest'],
+      groupName: 'github actions',
+    },
+    {
+      description: 'Group dev dependencies separately',
+      matchDepTypes: ['devDependencies', 'dev', 'dependency-groups'],
+      matchUpdateTypes: ['minor', 'patch'],
+      groupName: 'dev dependencies',
+    },
   ],
 
   vulnerabilityAlerts: {
